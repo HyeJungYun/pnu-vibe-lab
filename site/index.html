@@ -29,8 +29,11 @@ h2{font-size:clamp(22px,2.5vw,28px);letter-spacing:-.055em;margin:11px 0 6px}
 .copy p{color:#51576b;font-size:16px;margin-bottom:25px;max-width:24em}
 .link{margin-top:auto;background:var(--ink);color:white;padding:12px 18px;border-radius:11px;font-weight:700}
 .link:after{content:"";position:absolute;inset:0}
-.pdf-guide{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:10px 6px;border-radius:10px;font-weight:700;font-size:15px;line-height:24px;background:var(--pale);color:var(--ink)}
+.downloads{position:relative;display:grid;grid-template-columns:1fr 1.15fr;gap:8px;margin-top:10px;container-type:inline-size}
+.pdf-guide{display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 4px;border-radius:10px;font-weight:700;font-size:15px;line-height:24px;background:var(--pale);color:var(--ink)}
 .pdf-guide:hover{text-decoration:underline}
+@container (max-width:355px){.pdf-guide{font-size:13px;gap:4px}.pdf-guide svg{width:16px}}
+@container (max-width:275px){.downloads .pdf-guide{grid-column:1/-1}}
 a:focus-visible{outline:3px solid var(--bright);outline-offset:3px}
 footer{color:#555e76;font-size:14px;margin:24px auto 32px;gap:16px;align-items:start}
 footer span{white-space:nowrap}
@@ -59,7 +62,10 @@ footer span{white-space:nowrap}
 <div class="copy"><div class="meta"><b>1일차</b>1월 6일(수) <span>14:00–16:00</span></div>
 <h2>관심 공고 캘린더 만들기</h2><p>관심 공고를 찜하고 마감일과 메모를 기록하세요. 저장한 앱을 열 때마다 공고를 다시 확인합니다.</p>
 <a class="link" href="day1.html">1일차 실습 시작 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="white" stroke-width="2"/></svg></a>
-<a class="pdf-guide" href="guides/day1.pdf" download="VibeLab_1일차_학생용가이드.pdf"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1일차 학생용 가이드 PDF 다운로드</a>
+<div class="downloads">
+<a class="pdf-guide" href="lectures/day1.pdf" download="VibeLab_1일차_강의안.pdf" aria-label="1일차 강의안 PDF 다운로드"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>강의안 PDF</a>
+<a class="pdf-guide" href="guides/day1.pdf" download="VibeLab_1일차_학생용가이드.pdf" aria-label="1일차 학생용 가이드 PDF 다운로드"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>학생용 가이드 PDF</a>
+</div>
 </div></article>
 <article>
 <svg class="art" aria-hidden="true" viewBox="0 0 300 164">
@@ -79,7 +85,10 @@ footer span{white-space:nowrap}
 <div class="copy"><div class="meta"><b>2일차</b>1월 7일(목) <span>14:00–16:00</span></div>
 <h2>웹 포트폴리오 만들기</h2><p>희망 직무에 맞는 경험을 하나 골라 내 역할과 성과를 한 페이지로 소개하세요. 첫날 파일 없이도 시작할 수 있어요.</p>
 <a class="link" href="day2.html">2일차 실습 시작 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="white" stroke-width="2"/></svg></a>
-<a class="pdf-guide" href="guides/day2.pdf" download="VibeLab_2일차_학생용가이드.pdf"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2일차 학생용 가이드 PDF 다운로드</a>
+<div class="downloads">
+<a class="pdf-guide" href="lectures/day2.pdf" download="VibeLab_2일차_강의안.pdf" aria-label="2일차 강의안 PDF 다운로드"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>강의안 PDF</a>
+<a class="pdf-guide" href="guides/day2.pdf" download="VibeLab_2일차_학생용가이드.pdf" aria-label="2일차 학생용 가이드 PDF 다운로드"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>학생용 가이드 PDF</a>
+</div>
 </div></article>
 </nav></main>
 <footer><div>작업은 현재 브라우저에 저장됩니다. 다른 기기에서 이어 하려면 프로젝트 파일을 저장하세요.</div><span>2027년 1월 6일–7일 · 매일 14:00–16:00</span></footer>
